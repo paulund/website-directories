@@ -35,10 +35,10 @@ submission form.
 | RapidAPI | [rapidapi.com](https://rapidapi.com) | 86 | ? | Free + commission | Largest API marketplace; publish a listing with pricing tiers. |
 | Postman API Network | [postman.com/explore](https://postman.com/explore) | 92 | N | Free | Publish a public workspace and collection. |
 | APIs.guru | [apis.guru](https://apis.guru) | 60 | D | Free | OpenAPI directory; submit a spec through GitHub. |
-| APIs.io | [apis.io](https://apis.io) | 50 | ? | Free | Open API search index. |
+| APIs.io | [apis.io](https://apis.io) | 50 | D | Free | Open API search index. |
 | API List | [apilist.fun](https://apilist.fun) | 54 | ? | Free | Curated public API list with a submit form. |
 | Any API | [any-api.com](https://any-api.com) | 55 | ? | Free | Documentation and test console for public APIs. |
-| API Tracker | [apitracker.io](https://apitracker.io) | 55 | ? | Free | API directory; verify it is still active. |
+| API Tracker | [apitracker.io](https://apitracker.io) | 55 | D | Free | API directory; verify it is still active. |
 | ProgrammableWeb | [programmableweb.com](https://programmableweb.com) | 80 | ? | ? | Long-running API directory; verify current status. |
 | Zyla API Hub | [zylalabs.com](https://zylalabs.com) | 50 | ? | Revenue share | API marketplace. |
 | SDKs.io | [sdks.io](https://sdks.io) | 45 | ? | ? | Aggregates APIs and SDKs. |
@@ -56,17 +56,17 @@ upstream that most directories ingest.
 | --- | --- | --- | --- | --- | --- |
 | Official MCP Registry | [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io) | ~55 | — | Free | Canonical metadata registry; publish with `mcp-publisher`. |
 | GitHub MCP Registry | [github.com/mcp](https://github.com/mcp) | 96 | N | Free | Reads the official registry; request inclusion. |
-| Glama | [glama.ai/mcp](https://glama.ai/mcp) | 60 | ? | Free + paid | Largest catalogue, with quality and license grades. |
+| Glama | [glama.ai/mcp](https://glama.ai/mcp) | 60 | D | Free + paid | Largest catalogue, with quality and license grades. |
 | Smithery | [smithery.ai](https://smithery.ai) | 60 | ? | ? | Directory (connection service ended Oct 2026; now part of Arcade). |
-| mcp.so | [mcp.so](https://mcp.so) | 60 | ? | Free + paid | Community directory with strong SEO. |
+| mcp.so | [mcp.so](https://mcp.so) | 60 | N | Free + paid | Community directory with strong SEO. |
 | PulseMCP | [pulsemcp.com](https://pulsemcp.com) | 50 | ? | ? | Directory plus editorial newsletter. |
 | MCP Market | [mcpmarket.com](https://mcpmarket.com) | 55 | ? | Free + paid | Directory with categories. |
-| mcpservers.org | [mcpservers.org](https://mcpservers.org) | 45 | ? | Free + paid | Curated server list. |
+| mcpservers.org | [mcpservers.org](https://mcpservers.org) | 45 | D | Free + paid | Curated server list. |
 | awesome-mcp-servers | [github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 96 | N | Free | Open a PR against the list. |
-| Docker MCP Catalog | [hub.docker.com/mcp](https://hub.docker.com/mcp) | 90 | ? | Free | Docker Desktop catalogue. |
+| Docker MCP Catalog | [hub.docker.com/mcp](https://hub.docker.com/mcp) | 90 | D | Free | Docker Desktop catalogue. |
 | Cursor Directory | [cursor.directory](https://cursor.directory) | 60 | ? | Free | Cursor IDE integrations. |
 | Cursor Marketplace | [cursor.com/marketplace](https://cursor.com/marketplace) | 85 | ? | ? | Publisher application. |
-| MCP Server Finder | [mcpserverfinder.com](https://mcpserverfinder.com) | 40 | ? | Free | Community directory. |
+| MCP Server Finder | [mcpserverfinder.com](https://mcpserverfinder.com) | 40 | D | Free | Community directory. |
 | MCPub | [mcpub.dev](https://mcpub.dev) | 35 | ? | Free | Open, no-gatekeeper directory. |
 | Microsoft MCP Center | [mcp.azure.com](https://mcp.azure.com) | 50 | ? | Free | Showcase; request via a GitHub issue. |
 | Claude Market | [claudemarket.ai](https://claudemarket.ai) | 40 | ? | Paid | Paid listing ($19 one-time, refunded if rejected). |
@@ -79,22 +79,22 @@ and a lot of the low-rated ones are link farms. Prefer quality over volume.
 
 | Directory | URL | DR | Link | Cost | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Curlie | [curlie.org](https://curlie.org) | 85 | ? | Free | Human-edited general directory (DMOZ successor). |
+| Curlie | [curlie.org](https://curlie.org) | 85 | D | Free | Human-edited general directory (DMOZ successor). |
 | Best of the Web | [botw.org](https://botw.org) | 78 | D | Paid | Paid editorial review; long-running. |
 | Jasmine Directory | [jasminedirectory.com](https://jasminedirectory.com) | 70 | D | Paid | Human-curated, paid review fee. |
-| Ezilon | [ezilon.com](https://ezilon.com) | 65 | ? | Free + paid | Regional and general directory. |
-| Viesearch | [viesearch.com](https://viesearch.com) | 57 | ? | ? | Human-reviewed general directory. |
-| Alive Directory | [alivedirectory.com](https://alivedirectory.com) | 50 | ? | Paid | General web directory. |
+| Ezilon | [ezilon.com](https://ezilon.com) | 65 | D | Free + paid | Regional and general directory. |
+| Viesearch | [viesearch.com](https://viesearch.com) | 57 | D | ? | Human-reviewed general directory. |
+| Alive Directory | [alivedirectory.com](https://alivedirectory.com) | 50 | D | Paid | General web directory. |
 | Jayde | [jayde.com](https://jayde.com) | 64 | ? | Free | Business and technology directory. |
 | A1 Web Directory | [a1webdirectory.org](https://a1webdirectory.org) | 42 | ? | ? | General directory. |
 | SoMuch | [somuch.com](https://somuch.com) | 36 | ? | Free + paid | Broad multi-category directory. |
 | Elib | [elib.org](https://elib.org) | 38 | ? | ? | General directory. |
 | Entireweb | [entireweb.com](https://entireweb.com) | 70 | ? | ? | Search engine plus directory. |
 | ExactSeek | [exactseek.com](https://exactseek.com) | 65 | ? | Free | Search and directory. |
-| AbiLogic | [abilogic.com](https://abilogic.com) | 50 | ? | Paid | Business-focused directory. |
+| AbiLogic | [abilogic.com](https://abilogic.com) | 50 | N | Paid | Business-focused directory. |
 | Webwiki | [webwiki.com](https://webwiki.com) | 78 | ? | Free | Directory with reviews. |
 | Active Search Results | [activesearchresults.com](https://activesearchresults.com) | 78 | ? | Free | Search directory. |
-| HotVsNot | [hotvsnot.com](https://hotvsnot.com) | 71 | ? | ? | General directory. |
+| HotVsNot | [hotvsnot.com](https://hotvsnot.com) | 71 | D | ? | General directory. |
 | Spoke | [spoke.com](https://spoke.com) | 68 | ? | ? | Business directory. |
 | Aviva Directory | [avivadirectory.com](https://avivadirectory.com) | 55 | D | Paid | Edited; reciprocal link or paid review. |
 | Link Centre | [linkcentre.com](https://linkcentre.com) | 50 | D | Free + paid | Free general directory. |
@@ -118,7 +118,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | Software Advice | [softwareadvice.com](https://softwareadvice.com) | 80 | N | Free + paid | Software comparison. |
 | TrustRadius | [trustradius.com](https://trustradius.com) | 75 | N | Free + paid | B2B software reviews. |
 | BetaList | [betalist.com](https://betalist.com) | 61 | D | Paid | Startup launch directory. |
-| SaaSHub | [saashub.com](https://saashub.com) | 74 | ? | Free | SaaS directory. |
+| SaaSHub | [saashub.com](https://saashub.com) | 74 | N | Free | SaaS directory. |
 | StackShare | [stackshare.io](https://stackshare.io) | 80 | ? | Free | Tech stack profiles. |
 | SideProjectors | [sideprojectors.com](https://sideprojectors.com) | 71 | ? | Free | Side-project directory. |
 | Slant | [slant.co](https://slant.co) | 68 | ? | Free | Product recommendations. |
@@ -126,15 +126,15 @@ check whether a listing is dofollow before counting it as a backlink.
 | Wellfound | [wellfound.com](https://wellfound.com) | 82 | N | Free | Startup company page. |
 | F6S | [f6s.com](https://f6s.com) | 80 | N | Free | Startup profile. |
 | Indie Hackers | [indiehackers.com](https://indiehackers.com) | 75 | N | Free | Product page and community. |
-| BetaPage | [betapage.co](https://betapage.co) | 60 | ? | ? | Launch directory. |
+| BetaPage | [betapage.co](https://betapage.co) | 60 | N | ? | Launch directory. |
 | Launching Next | [launchingnext.com](https://launchingnext.com) | 60 | ? | Free + paid | Launch directory. |
 | Startup Stash | [startupstash.com](https://startupstash.com) | 62 | ? | Free | Tools directory. |
 | Startup Ranking | [startup-ranking.com](https://startup-ranking.com) | 58 | D | Free | Free startup profile. |
 | SaaSworthy | [saasworthy.com](https://saasworthy.com) | 55 | ? | Free | SaaS directory. |
 | Peerlist | [peerlist.io](https://peerlist.io) | 60 | ? | Free | Developer products. |
 | Toolfolio | [toolfolio.io](https://toolfolio.io) | 45 | D | Free | AI and SaaS tools. |
-| DevHunt | [devhunt.org](https://devhunt.org) | 55 | ? | Free + paid | Developer tools. |
-| LibHunt | [libhunt.com](https://libhunt.com) | 60 | ? | Free | Open-source libraries. |
+| DevHunt | [devhunt.org](https://devhunt.org) | 55 | D | Free + paid | Developer tools. |
+| LibHunt | [libhunt.com](https://libhunt.com) | 60 | N | Free | Open-source libraries. |
 
 ## Blog and content directories
 
@@ -147,7 +147,7 @@ For blogs, newsletters and written content.
 | Blogarama | [blogarama.com](https://blogarama.com) | 68 | ? | Free + paid | Blog directory. |
 | Pearltrees | [pearltrees.com](https://pearltrees.com) | 85 | ? | Free | Curated collections of pages. |
 | BlogFlux | [blogflux.com](https://blogflux.com) | 50 | ? | Free | Blog tools and directory. |
-| AllTop | [alltop.com](https://alltop.com) | 70 | ? | Free | Curated blog topics; verify it is active. |
+| AllTop | [alltop.com](https://alltop.com) | 70 | D | Free | Curated blog topics; verify it is active. |
 
 ## Developer and community platforms
 
@@ -159,14 +159,14 @@ tools. Most links are nofollow; the value is traffic and credibility.
 | GitHub | [github.com](https://github.com) | 96 | N | Free | Repos, org profile, topics. |
 | Stack Overflow | [stackoverflow.com](https://stackoverflow.com) | 91 | N | Free | Q&A. |
 | Dev.to | [dev.to](https://dev.to) | 90 | N | Free | Articles. |
-| Hashnode | [hashnode.com](https://hashnode.com) | 80 | ? | Free | Developer blog. |
+| Hashnode | [hashnode.com](https://hashnode.com) | 80 | D | Free | Developer blog. |
 | Hacker News | [news.ycombinator.com](https://news.ycombinator.com) | 91 | N | Free | "Show HN" posts. |
 | Reddit | [reddit.com](https://reddit.com) | 92 | N | Free | Relevant subreddits. |
 | Lobsters | [lobste.rs](https://lobste.rs) | 62 | N | Free | Developer links (invite only). |
 | DZone | [dzone.com](https://dzone.com) | 80 | N | Free | Articles. |
 | HackerNoon | [hackernoon.com](https://hackernoon.com) | 85 | N | Free | Articles. |
 | InfoQ | [infoq.com](https://infoq.com) | 80 | N | Free | News and articles. |
-| Mastodon | [joinmastodon.org](https://joinmastodon.org) | 85 | ? | Free | Fediverse profile. |
+| Mastodon | [joinmastodon.org](https://joinmastodon.org) | 85 | D | Free | Fediverse profile. |
 | LinkedIn | [linkedin.com](https://linkedin.com) | 98 | N | Free | Company page. |
 | YouTube | [youtube.com](https://youtube.com) | 100 | N | Free | Video content. |
 
