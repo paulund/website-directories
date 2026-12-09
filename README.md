@@ -39,7 +39,7 @@ submission form.
 | APIs.io | [apis.io](https://apis.io) | 50 | D | Free | Open API search index. |
 | API List | [apilist.fun](https://apilist.fun) | 54 | ? | Free | Curated public API list with a submit form. |
 | API Tracker | [apitracker.io](https://apitracker.io) | 55 | D | Free | API directory; verify it is still active. |
-| Zyla API Hub | [zylalabs.com](https://zylalabs.com) | 50 | ? | Revenue share | API marketplace. |
+| Zyla API Hub | [zylalabs.com](https://zylalabs.com) | 50 | D | Revenue share | API marketplace. |
 | SDKs.io | [sdks.io](https://sdks.io) | 45 | ? | ? | Aggregates APIs and SDKs. |
 | APIs List | [apislist.com](https://apislist.com) | 45 | ? | Free | Curated public API list. |
 | Public APIs (GitHub) | [github.com/public-apis/public-apis](https://github.com/public-apis/public-apis) | 96 | N | Free | Open a PR to add an entry under the right category. |
@@ -56,7 +56,7 @@ upstream that most directories ingest.
 | GitHub MCP Registry | [github.com/mcp](https://github.com/mcp) | 96 | N | Free | Reads the official registry; request inclusion. |
 | Glama | [glama.ai/mcp](https://glama.ai/mcp) | 60 | D | Free + paid | Largest catalogue, with quality and license grades. |
 | mcp.so | [mcp.so](https://mcp.so) | 60 | N | Free + paid | Community directory with strong SEO. |
-| MCP Market | [mcpmarket.com](https://mcpmarket.com) | 55 | ? | Free + paid | Directory with categories. |
+| MCP Market | [mcpmarket.com](https://mcpmarket.com) | 55 | D | Free + paid | Directory with categories. |
 | mcpservers.org | [mcpservers.org](https://mcpservers.org) | 45 | D | Free + paid | Curated server list. |
 | awesome-mcp-servers | [github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 96 | N | Free | Open a PR against the list. |
 | Docker MCP Catalog | [hub.docker.com/mcp](https://hub.docker.com/mcp) | 90 | D | Free | Docker Desktop catalogue. |
@@ -64,7 +64,7 @@ upstream that most directories ingest.
 | Cursor Marketplace | [cursor.com/marketplace](https://cursor.com/marketplace) | 85 | ? | ? | Publisher application. |
 | MCP Server Finder | [mcpserverfinder.com](https://mcpserverfinder.com) | 40 | D | Free | Community directory. |
 | MCPub | [mcpub.dev](https://mcpub.dev) | 35 | ? | Free | Open, no-gatekeeper directory. |
-| Claude Market | [claudemarket.ai](https://claudemarket.ai) | 40 | ? | Paid | Paid listing ($19 one-time, refunded if rejected). |
+| Claude Market | [claudemarket.ai](https://claudemarket.ai) | 40 | D | Paid | Paid listing ($19 one-time, refunded if rejected). |
 | best-of-mcp-servers | [github.com/tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers) | 96 | N | Free | Auto-ranked list; add via PR. |
 
 ## General web directories (SEO)
@@ -107,7 +107,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | TrustRadius | [trustradius.com](https://trustradius.com) | 75 | N | Free + paid | B2B software reviews. |
 | BetaList | [betalist.com](https://betalist.com) | 61 | D | Paid | Startup launch directory. |
 | SaaSHub | [saashub.com](https://saashub.com) | 74 | N | Free | SaaS directory. |
-| StackShare | [stackshare.io](https://stackshare.io) | 80 | ? | Free | Tech stack profiles. |
+| StackShare | [stackshare.io](https://stackshare.io) | 80 | D | Free | Tech stack profiles. |
 | SideProjectors | [sideprojectors.com](https://sideprojectors.com) | 71 | ? | Free | Side-project directory. |
 | Slant | [slant.co](https://slant.co) | 68 | ? | Free | Product recommendations. |
 | Crunchbase | [crunchbase.com](https://crunchbase.com) | 91 | N | Free + paid | Company profile. |
@@ -118,7 +118,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | Launching Next | [launchingnext.com](https://launchingnext.com) | 60 | ? | Free + paid | Launch directory. |
 | Startup Stash | [startupstash.com](https://startupstash.com) | 62 | ? | Free | Tools directory. |
 | Startup Ranking | [startup-ranking.com](https://startup-ranking.com) | 58 | D | Free | Free startup profile. |
-| SaaSworthy | [saasworthy.com](https://saasworthy.com) | 55 | ? | Free | SaaS directory. |
+| SaaSworthy | [saasworthy.com](https://saasworthy.com) | 55 | D | Free | SaaS directory. |
 | Peerlist | [peerlist.io](https://peerlist.io) | 60 | ? | Free | Developer products. |
 | Toolfolio | [toolfolio.io](https://toolfolio.io) | 45 | D | Free | AI and SaaS tools. |
 | DevHunt | [devhunt.org](https://devhunt.org) | 55 | D | Free + paid | Developer tools. |
@@ -130,7 +130,7 @@ For blogs, newsletters and written content.
 
 | Directory | URL | DR | Link | Cost | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Feedspot | [feedspot.com](https://feedspot.com) | 75 | ? | Free + paid | Blog and RSS directory. |
+| Feedspot | [feedspot.com](https://feedspot.com) | 75 | N | Free + paid | Blog and RSS directory. |
 | Blogarama | [blogarama.com](https://blogarama.com) | 68 | ? | Free + paid | Blog directory. |
 | Pearltrees | [pearltrees.com](https://pearltrees.com) | 85 | ? | Free | Curated collections of pages. |
 | BlogFlux | [blogflux.com](https://blogflux.com) | 50 | ? | Free | Blog tools and directory. |
