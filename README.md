@@ -23,6 +23,7 @@ category, sort by rating, and submit to the ones that fit.
 - [Software, SaaS and startup directories](#software-saas-and-startup-directories)
 - [Blog and content directories](#blog-and-content-directories)
 - [Developer and community platforms](#developer-and-community-platforms)
+- [Dead, closed and paused directories](#dead-closed-and-paused-directories)
 - [Contributing](#contributing)
 
 ## API directories
@@ -37,12 +38,9 @@ submission form.
 | APIs.guru | [apis.guru](https://apis.guru) | 60 | D | Free | OpenAPI directory; submit a spec through GitHub. |
 | APIs.io | [apis.io](https://apis.io) | 50 | D | Free | Open API search index. |
 | API List | [apilist.fun](https://apilist.fun) | 54 | ? | Free | Curated public API list with a submit form. |
-| Any API | [any-api.com](https://any-api.com) | 55 | ? | Free | Documentation and test console for public APIs. |
 | API Tracker | [apitracker.io](https://apitracker.io) | 55 | D | Free | API directory; verify it is still active. |
-| ProgrammableWeb | [programmableweb.com](https://programmableweb.com) | 80 | ? | ? | Long-running API directory; verify current status. |
 | Zyla API Hub | [zylalabs.com](https://zylalabs.com) | 50 | ? | Revenue share | API marketplace. |
 | SDKs.io | [sdks.io](https://sdks.io) | 45 | ? | ? | Aggregates APIs and SDKs. |
-| API For That | [apiforthat.com](https://apiforthat.com) | 40 | ? | Free | Small curated directory with niche categories. |
 | APIs List | [apislist.com](https://apislist.com) | 45 | ? | Free | Curated public API list. |
 | Public APIs (GitHub) | [github.com/public-apis/public-apis](https://github.com/public-apis/public-apis) | 96 | N | Free | Open a PR to add an entry under the right category. |
 | OpenAlternative | [openalternative.co](https://openalternative.co) | 55 | D | Free | Open-source alternatives directory. |
@@ -57,9 +55,7 @@ upstream that most directories ingest.
 | Official MCP Registry | [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io) | ~55 | — | Free | Canonical metadata registry; publish with `mcp-publisher`. |
 | GitHub MCP Registry | [github.com/mcp](https://github.com/mcp) | 96 | N | Free | Reads the official registry; request inclusion. |
 | Glama | [glama.ai/mcp](https://glama.ai/mcp) | 60 | D | Free + paid | Largest catalogue, with quality and license grades. |
-| Smithery | [smithery.ai](https://smithery.ai) | 60 | ? | ? | Directory (connection service ended Oct 2026; now part of Arcade). |
 | mcp.so | [mcp.so](https://mcp.so) | 60 | N | Free + paid | Community directory with strong SEO. |
-| PulseMCP | [pulsemcp.com](https://pulsemcp.com) | 50 | ? | ? | Directory plus editorial newsletter. |
 | MCP Market | [mcpmarket.com](https://mcpmarket.com) | 55 | ? | Free + paid | Directory with categories. |
 | mcpservers.org | [mcpservers.org](https://mcpservers.org) | 45 | D | Free + paid | Curated server list. |
 | awesome-mcp-servers | [github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 96 | N | Free | Open a PR against the list. |
@@ -68,7 +64,6 @@ upstream that most directories ingest.
 | Cursor Marketplace | [cursor.com/marketplace](https://cursor.com/marketplace) | 85 | ? | ? | Publisher application. |
 | MCP Server Finder | [mcpserverfinder.com](https://mcpserverfinder.com) | 40 | D | Free | Community directory. |
 | MCPub | [mcpub.dev](https://mcpub.dev) | 35 | ? | Free | Open, no-gatekeeper directory. |
-| Microsoft MCP Center | [mcp.azure.com](https://mcp.azure.com) | 50 | ? | Free | Showcase; request via a GitHub issue. |
 | Claude Market | [claudemarket.ai](https://claudemarket.ai) | 40 | ? | Paid | Paid listing ($19 one-time, refunded if rejected). |
 | best-of-mcp-servers | [github.com/tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers) | 96 | N | Free | Auto-ranked list; add via PR. |
 
@@ -86,21 +81,14 @@ and a lot of the low-rated ones are link farms. Prefer quality over volume.
 | Viesearch | [viesearch.com](https://viesearch.com) | 57 | D | ? | Human-reviewed general directory. |
 | Alive Directory | [alivedirectory.com](https://alivedirectory.com) | 50 | D | Paid | General web directory. |
 | Jayde | [jayde.com](https://jayde.com) | 64 | ? | Free | Business and technology directory. |
-| A1 Web Directory | [a1webdirectory.org](https://a1webdirectory.org) | 42 | ? | ? | General directory. |
 | SoMuch | [somuch.com](https://somuch.com) | 36 | ? | Free + paid | Broad multi-category directory. |
-| Elib | [elib.org](https://elib.org) | 38 | ? | ? | General directory. |
-| Entireweb | [entireweb.com](https://entireweb.com) | 70 | ? | ? | Search engine plus directory. |
 | ExactSeek | [exactseek.com](https://exactseek.com) | 65 | ? | Free | Search and directory. |
 | AbiLogic | [abilogic.com](https://abilogic.com) | 50 | N | Paid | Business-focused directory. |
 | Webwiki | [webwiki.com](https://webwiki.com) | 78 | ? | Free | Directory with reviews. |
 | Active Search Results | [activesearchresults.com](https://activesearchresults.com) | 78 | ? | Free | Search directory. |
 | HotVsNot | [hotvsnot.com](https://hotvsnot.com) | 71 | D | ? | General directory. |
-| Spoke | [spoke.com](https://spoke.com) | 68 | ? | ? | Business directory. |
 | Aviva Directory | [avivadirectory.com](https://avivadirectory.com) | 55 | D | Paid | Edited; reciprocal link or paid review. |
 | Link Centre | [linkcentre.com](https://linkcentre.com) | 50 | D | Free + paid | Free general directory. |
-| DMOZ Live | [dmozlive.com](https://dmozlive.com) | 60 | ? | ? | DMOZ mirror. |
-| Open Directory Project | [dmoztools.net](https://dmoztools.net) | 65 | ? | ? | Archive of the old ODP. |
-| USAWebDirectory | [usawebdirectory.com](https://usawebdirectory.com) | 60 | ? | ? | US-focused directory. |
 | iBegin | [ibegin.com](https://ibegin.com) | 66 | ? | Free | Local directory. |
 
 ## Software, SaaS and startup directories
@@ -142,7 +130,6 @@ For blogs, newsletters and written content.
 
 | Directory | URL | DR | Link | Cost | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Bloglovin' | [bloglovin.com](https://bloglovin.com) | 80 | ? | Free | Blog reader and discovery. |
 | Feedspot | [feedspot.com](https://feedspot.com) | 75 | ? | Free + paid | Blog and RSS directory. |
 | Blogarama | [blogarama.com](https://blogarama.com) | 68 | ? | Free + paid | Blog directory. |
 | Pearltrees | [pearltrees.com](https://pearltrees.com) | 85 | ? | Free | Curated collections of pages. |
@@ -169,6 +156,27 @@ tools. Most links are nofollow; the value is traffic and credibility.
 | Mastodon | [joinmastodon.org](https://joinmastodon.org) | 85 | D | Free | Fediverse profile. |
 | LinkedIn | [linkedin.com](https://linkedin.com) | 98 | N | Free | Company page. |
 | YouTube | [youtube.com](https://youtube.com) | 100 | N | Free | Video content. |
+
+## Dead, closed and paused directories
+
+Kept for reference only. Do not submit to these; several live domains now host unrelated businesses.
+
+| Directory | URL | Status |
+| --- | --- | --- |
+| A1 Web Directory | [a1webdirectory.org](https://a1webdirectory.org) | Redirects to a casino/slots site (Dec 2026) |
+| Any API | [any-api.com](https://any-api.com) | Redirects to APILayer; no longer a directory |
+| API For That | [apiforthat.com](https://apiforthat.com) | Heroku app gone ("No such app") |
+| Bloglovin' | [bloglovin.com](https://bloglovin.com) | No longer a working directory ("coming soon") |
+| DMOZ Live | [dmozlive.com](https://dmozlive.com) | Unreachable |
+| Elib | [elib.org](https://elib.org) | Repurposed as an Italian how-to blog |
+| Entireweb | [entireweb.com](https://entireweb.com) | Homepage is only a status page; appears discontinued |
+| Microsoft MCP Center | [mcp.azure.com](https://mcp.azure.com) | No DNS record |
+| Open Directory Project | [dmoztools.net](https://dmoztools.net) | Unreachable archive of the old ODP |
+| ProgrammableWeb | [programmableweb.com](https://programmableweb.com) | Shut down in 2022 |
+| PulseMCP | [pulsemcp.com](https://pulsemcp.com) | Paused since Sep 2026 |
+| Smithery | [smithery.ai](https://smithery.ai) | Closed to submissions Oct 2026 |
+| Spoke | [spoke.com](https://spoke.com) | Now a delivery-software company |
+| USAWebDirectory | [usawebdirectory.com](https://usawebdirectory.com) | Domain parked for sale |
 
 ## Contributing
 
