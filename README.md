@@ -123,6 +123,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | Toolfolio | [toolfolio.io](https://toolfolio.io) | 45 | D | Free | AI and SaaS tools. |
 | DevHunt | [devhunt.org](https://devhunt.org) | 55 | D | Free + paid | Developer tools. |
 | LibHunt | [libhunt.com](https://libhunt.com) | 60 | N | Free | Open-source libraries. |
+| CodeTrendy | [codetrendy.com](https://codetrendy.com) | ? | ? | Free + paid | Startup, SaaS and dev-tool directory. Free listing needs a homepage badge and a 30+ day review; paid from $21 is followed. |
 
 ## Blog and content directories
 
