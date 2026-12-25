@@ -125,6 +125,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | LibHunt | [libhunt.com](https://libhunt.com) | 60 | N | Free | Open-source libraries. |
 | CodeTrendy | [codetrendy.com](https://codetrendy.com) | ? | ? | Free + paid | Startup, SaaS and dev-tool directory. Free listing needs a homepage badge and a 30+ day review; paid from $21 is followed. |
 | SitePatent | [sitepatent.com](https://sitepatent.com) | ? | ? | Free + paid | Screened directory of startups, tools and online products, sorted by category and tech stack. Free listing needs a homepage badge and waits 30+ days; paid from $21 one-time publishes at once. |
+| Awesome AI Startups | [github.com/nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) | 96 | N | Free | Curated directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded); submit via PR. |
 
 ## Blog and content directories
 
