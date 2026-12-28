@@ -107,6 +107,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | TrustRadius | [trustradius.com](https://trustradius.com) | 75 | N | Free + paid | B2B software reviews. |
 | BetaList | [betalist.com](https://betalist.com) | 61 | D | Paid | Startup launch directory. |
 | SaaSHub | [saashub.com](https://saashub.com) | 74 | N | Free | SaaS directory. |
+| Tool Index | [toolindex.net/submit](https://toolindex.net/submit) | 71 | D | Freemium | AI tools, SaaS and developer software. Free listing needs a link back. |
 | StackShare | [stackshare.io](https://stackshare.io) | 80 | D | Free | Tech stack profiles. |
 | SideProjectors | [sideprojectors.com](https://sideprojectors.com) | 71 | ? | Free | Side-project directory. |
 | Slant | [slant.co](https://slant.co) | 68 | ? | Free | Product recommendations. |
