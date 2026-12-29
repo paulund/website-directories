@@ -125,6 +125,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | Toolfolio | [toolfolio.io](https://toolfolio.io) | 45 | D | Free | AI and SaaS tools. |
 | DevHunt | [devhunt.org](https://devhunt.org) | 55 | D | Free + paid | Developer tools. |
 | LibHunt | [libhunt.com](https://libhunt.com) | 60 | N | Free | Open-source libraries. |
+| Altworthy | [altworthy.com/submit](https://altworthy.com/submit) | ? | N | Free + paid | Alternatives to Big Tech apps. Free listings require email sign-in and product checks. Paid promotion is optional. |
 | CodeTrendy | [codetrendy.com](https://codetrendy.com) | ? | ? | Free + paid | Startup, SaaS and dev-tool directory. Free listing needs a homepage badge and a 30+ day review; paid from $21 is followed. |
 | SitePatent | [sitepatent.com](https://sitepatent.com) | ? | ? | Free + paid | Screened directory of startups, tools and online products, sorted by category and tech stack. Free listing needs a homepage badge and waits 30+ days; paid from $21 one-time publishes at once. |
 | Stepthrough | [ynteractive.com/content/ai-tools/submit](https://ynteractive.com/content/ai-tools/submit) | ? | D | Free + paid | AI tools directory. Free hand-reviewed listing with a followed link, no account needed, about 30 days; optional $9 fast-track is rel=sponsored. Has a submit API for agents. |
