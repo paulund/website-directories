@@ -131,6 +131,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | CodeTrendy | [codetrendy.com](https://codetrendy.com) | ? | ? | Free + paid | Startup, SaaS and dev-tool directory. Free listing needs a homepage badge and a 30+ day review; paid from $21 is followed. |
 | SitePatent | [sitepatent.com](https://sitepatent.com) | ? | ? | Free + paid | Screened directory of startups, tools and online products, sorted by category and tech stack. Free listing needs a homepage badge and waits 30+ days; paid from $21 one-time publishes at once. |
 | Stepthrough | [ynteractive.com/content/ai-tools/submit](https://ynteractive.com/content/ai-tools/submit) | ? | D | Free + paid | AI tools directory. Free hand-reviewed listing with a followed link, no account needed, about 30 days; optional $9 fast-track is rel=sponsored. Has a submit API for agents. |
+| Rocket Sloth Launch | [rocketsloth.ai/launch/submit](https://rocketsloth.ai/launch/submit) | ? | D | Free | Public web apps, games and tools built with AI coding tools. Requires a working HTTPS link and automated review. |
 
 ## Blog and content directories
 
