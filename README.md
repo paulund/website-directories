@@ -67,6 +67,7 @@ upstream that most directories ingest.
 | Claude Market | [claudemarket.ai](https://claudemarket.ai) | 40 | D | Paid | Paid listing ($19 one-time, refunded if rejected). |
 | best-of-mcp-servers | [github.com/tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers) | 96 | N | Free | Auto-ranked list; add via PR. |
 | Best MCP | [bestmcp.it/submit](https://bestmcp.it/submit) | ? | ? | Free | Search directory for 70,000+ MCP servers by name, service or task, with install commands, remote endpoints, auth types and listing pages; submit a public GitHub repo. Remote MCP endpoint also available at `https://bestmcp.it/mcp`. |
+| Agent Index | [aiagentindex.com/get-listed](https://aiagentindex.com/get-listed/) | ? | ? | Paid | AI agents, MCP servers and public APIs by task. A Featured place is one payment for 12 months. |
 
 ## General web directories (SEO)
 
