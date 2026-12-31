@@ -122,6 +122,7 @@ check whether a listing is dofollow before counting it as a backlink.
 | Startup Stash | [startupstash.com](https://startupstash.com) | 62 | ? | Free | Tools directory. |
 | Startup Ranking | [startup-ranking.com](https://startup-ranking.com) | 58 | D | Free | Free startup profile. |
 | SaaSworthy | [saasworthy.com](https://saasworthy.com) | 55 | D | Free | SaaS directory. |
+| Lister | [lister.ai/companies](https://www.lister.ai/companies) | ? | ? | Paid | Top 10 rankings of software, AI tools and agencies. Paid positions for 12 months. No account needed. |
 | Peerlist | [peerlist.io](https://peerlist.io) | 60 | ? | Free | Developer products. |
 | Toolfolio | [toolfolio.io](https://toolfolio.io) | 45 | D | Free | AI and SaaS tools. |
 | DevHunt | [devhunt.org](https://devhunt.org) | 55 | D | Free + paid | Developer tools. |
