@@ -1,9 +1,13 @@
 # Contributing
 
-Thanks for helping keep this list useful. It is a shared reference, so small,
-verified additions are better than big unverified ones.
+This list is no longer accepting outside contributions. It is maintained by the
+repository owner only, and pull requests from external contributors are closed.
 
-## Adding a directory
+If you have a suggestion for a directory that should be added or removed, please
+open an issue using the "Add a directory" template and the owner will decide
+whether to include it.
+
+## Adding a directory (owner only)
 
 1. Pick the right category in `README.md` (API, MCP, general web, software/SaaS,
    blog, or developer platform).
@@ -19,9 +23,6 @@ verified additions are better than big unverified ones.
    - **Link**: `D` (dofollow), `N` (nofollow) or `?` (unknown or varies).
    - **Notes**: keep it short and factual. Say if it is paid, moderated, or
      possibly inactive.
-
-3. Keep the table readable. Rows are grouped by rough importance, not strictly
-   alphabetical, so put a genuinely useful entry near the top of its category.
 
 ## Rules
 
